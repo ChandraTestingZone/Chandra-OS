@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101827">
+  <title>ChandraOS</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: #0b1220; color: #edf3ff; font-family: system-ui, sans-serif; }
+    header { padding: 28px 22px 18px; background: linear-gradient(145deg,#172b49,#101827); border-bottom: 1px solid #263957; }
+    .eyebrow { color: #8db8ff; letter-spacing: .16em; font-size: 11px; font-weight: 700; }
+    h1 { margin: 8px 0 4px; font-size: 29px; }
+    .sub { color: #aab9cf; font-size: 14px; }
+    main { padding: 20px; max-width: 720px; margin: auto; }
+    .card { background: #131f31; border: 1px solid #263957; border-radius: 18px; padding: 18px; margin: 0 0 14px; }
+    .card h2 { margin: 0 0 8px; font-size: 17px; }
+    .muted { color: #aab9cf; font-size: 13px; line-height: 1.5; }
+    .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+    button { width: 100%; border: 1px solid #36527b; background: #1a2d49; color: #edf3ff; padding: 15px 12px; border-radius: 14px; font: inherit; text-align: left; }
+    button:active { transform: scale(.98); background: #25436c; }
+    .status { color: #8db8ff; font-size: 12px; margin-top: 12px; }
+    footer { text-align: center; color: #71839e; font-size: 11px; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">PERSONAL ANDROID WORKSPACE</div>
+    <h1>ChandraOS</h1>
+    <div class="sub">Your apps. Your tools. Your device.</div>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Welcome</h2>
+      <div class="muted">This is your first installable app foundation. We can add native Android capabilities and your own modules step by step.</div>
+      <div class="status" id="status">App interface loaded.</div>
+    </section>
+    <div class="grid">
+      <button onclick="showInfo('Workspace','Your personal workspace is ready.')"><strong>Workspace</strong><div class="muted">App dashboard</div></button>
+      <button onclick="showInfo('Files','File access will be added with Android permissions.')"><strong>Files</strong><div class="muted">Import and export</div></button>
+      <button onclick="showInfo('Tools','Your custom tools will appear here.')"><strong>Tools</strong><div class="muted">Personal utilities</div></button>
+      <button onclick="showInfo('Settings','Settings module is ready to be expanded.')"><strong>Settings</strong><div class="muted">App preferences</div></button>
+    </div>
+    <section class="card" style="margin-top:14px">
+      <h2 id="infoTitle">Getting started</h2>
+      <div class="muted" id="infoText">Tap a tile to test the interface. This starter works offline once installed.</div>
+    </section>
+  </main>
+  <footer>CHANDRAOS • PERSONAL BUILD</footer>
+  <script>
+    function showInfo(title, text) {
+      document.getElementById('infoTitle').textContent = title;
+      document.getElementById('infoText').textContent = text;
+      document.getElementById('status').textContent = title + ' selected.';
+    }
+  </script>
+</body>
+</html>

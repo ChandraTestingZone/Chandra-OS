@@ -1,0 +1,6 @@
+{
+  "appId": "com.chandra.chandraos",
+  "appName": "ChandraOS",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
